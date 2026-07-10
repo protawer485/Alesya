@@ -4,8 +4,8 @@ import os
 
 app = Flask(__name__)
 
-TELEGRAM_BOT_TOKEN = ""
-TELEGRAM_CHAT_ID = ""
+TELEGRAM_BOT_TOKEN = "8676717402:AAFt9CPRbzJPmhupqqJLs3J7Jqe_SnydU2E"
+TELEGRAM_CHAT_ID = "-1003999368970"
 
 HTML_TEMPLATE = '''
 <!DOCTYPE html>
@@ -1054,7 +1054,7 @@ HTML_TEMPLATE = '''
                         <input type="text" id="overnightCount" class="form-input" placeholder="Сколько человек?">
                     </div>
                 </div>
-                <div class="form-group"><label>Второй день мы будем праздновать в усадьбе неподалёку от Радивилок. Вы с нами?</label>
+                <div class="form-group"><label>Второй день мы будем праздновать в усадьбе неподалёку от Радзивилок. Вы с нами?</label>
                     <div class="radio-group">
                         <label class="radio-label"><input type="radio" name="secondDay" value="Да"> Да</label>
                         <label class="radio-label"><input type="radio" name="secondDay" value="Нет"> Нет</label>
